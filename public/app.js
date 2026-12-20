@@ -19,7 +19,7 @@ async function load() {
 }
 function showRoute() {
   let hash=location.hash.slice(1) || "home";
-  let view=hash==="admin"?"admin":hash==="characterDetail"?"characterDetail":hash;
+  let view=hash==="admin"?"admin":hash.startsWith("characterDetail/")?"characterDetail":hash;
   if (!["home","notice","characters","characterDetail","diary","admin"].includes(view)) view="home";
   $$(".view").forEach(el=>el.classList.toggle("active",el.id===view));
   if(view==="characterDetail") renderDetail();
