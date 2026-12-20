@@ -10,4 +10,4 @@ not_found_handling = "single-page-application"
 [[d1_databases]]
 binding = "DB"
 database_name = "orange-pixel-archive"
-database_id = "PASTE_YOUR_D1_DATABASE_ID_HERE"
+database_id = "8718cb3e-da0f-4815-8043-cefddfd43935"
